@@ -1,17 +1,18 @@
-# Anish Shakya — Academic Portfolio
+ANISH SHAKYA — MINIMAL ACADEMIC WEBSITE
 
-## Publish with GitHub Pages
-1. Sign in to GitHub as `theanishshakya-droid`.
-2. Create a **public** repository named exactly `theanishshakya-droid.github.io`.
-3. Upload `index.html` and the `assets` folder from this package.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then Save.
-6. Wait a few minutes and visit: https://theanishshakya-droid.github.io
+This design is inspired by the clean, text-focused academic profile at theshresthalab.github.io.
+It uses a single-column layout, serif name/section headings, white background, concise biography,
+and simple academic links.
 
-## Personalize before or after publishing
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your public contact email.
-- Add your CV as `assets/CV.pdf` (create the `assets` folder if needed).
-- Replace the initials/profile placeholder with your photo if desired.
-- Review all descriptions, skills, and activity details for accuracy before sharing with internship committees.
+PUBLISH / UPDATE
+1. Sign in to GitHub as theanishshakya-droid.
+2. Open the repository named theanishshakya-droid.github.io.
+3. Replace index.html with this updated index.html.
+4. Upload/replace the assets folder and keep assets/Anish_Shakya_CV.pdf.
+5. Commit changes. GitHub Pages will publish the update automatically.
 
-The site is a static HTML/CSS/JavaScript website; no paid hosting or domain is required.
+Website: https://theanishshakya-droid.github.io
+
+Review the content before publishing. The CV contains your email and phone number; consider whether
+you want those contact details publicly available. This website currently publishes the email but
+does not display the phone number.
