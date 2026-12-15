@@ -1,1 +1,1 @@
-Replace your GitHub Pages index.html with this index.html. Add your CV PDF in the same folder named CV.pdf. The hero and research background images are loaded from the public reference website's image assets. This recreates the homepage's layout and styling, with your content substituted.
+Replace your GitHub Pages index.html with this index.html and upload the assets folder too. The assets/hero.webp file is your selected homepage background photo. Keep the folder structure unchanged. Add your CV PDF as CV.pdf in the repository root if you want the Download CV link to work.
